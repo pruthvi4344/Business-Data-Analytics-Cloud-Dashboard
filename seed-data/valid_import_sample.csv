@@ -1,0 +1,4 @@
+order_number,customer_email,product_sku,region_name,order_date,status,quantity,unit_price
+ORD-DEMO-VALID-001,contact@anthonyadamsandwilli.example,SKU-1000,North America,2026-02-10,CONFIRMED,3,199.99
+ORD-DEMO-VALID-001,contact@anthonyadamsandwilli.example,SKU-1001,North America,2026-02-10,CONFIRMED,1,49.50
+ORD-DEMO-VALID-002,contact@anthonyadamsandwilli.example,SKU-1002,North America,2026-02-11,DELIVERED,5,89.00

@@ -1,0 +1,9 @@
+order_number,customer_email,product_sku,region_name,order_date,status,quantity,unit_price
+ORD-DEMO-BAD-001,not-a-real-customer@nowhere.example,SKU-1000,North America,2026-02-12,CONFIRMED,2,199.99
+ORD-DEMO-BAD-002,contact@anthonyadamsandwilli.example,SKU-9999,North America,2026-02-12,CONFIRMED,2,199.99
+ORD-DEMO-BAD-003,contact@anthonyadamsandwilli.example,SKU-1000,Antarctica,2026-02-12,CONFIRMED,2,199.99
+ORD-DEMO-BAD-004,contact@anthonyadamsandwilli.example,SKU-1000,North America,2099-01-01,CONFIRMED,2,199.99
+ORD-DEMO-BAD-005,contact@anthonyadamsandwilli.example,SKU-1000,North America,2026-02-12,NOT_A_REAL_STATUS,2,199.99
+ORD-DEMO-BAD-006,contact@anthonyadamsandwilli.example,SKU-1000,North America,2026-02-12,CONFIRMED,-3,199.99
+ORD-DEMO-BAD-007,,SKU-1000,North America,2026-02-12,CONFIRMED,2,199.99
+ORD-DEMO-BAD-008,contact@anthonyadamsandwilli.example,SKU-1000,North America,not-a-date,CONFIRMED,2,199.99
